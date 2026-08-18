@@ -14,7 +14,7 @@ void uart_init(void)
     DDRF = 0x01;
     
     //IDLE STATE -> 1 ALWAYS HIGH UNTIL START BIT HAS ARRIVED
-    PORTF = 0X11;///changes 01
+    PORTF = 0X1;
 
 }
 
